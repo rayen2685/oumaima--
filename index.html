@@ -1,0 +1,1116 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لأميمة الرائعة 🌸</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@300;400;600;700;800&family=Abril+Fatface&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bg-light: #fff5f8;
+            --bg-card: #ffffff;
+            --text-primary: #2d2d2d;
+            --text-secondary: #666;
+            --accent-pink: #ff6b9d;
+            --accent-rose: #ffc2d4;
+            --accent-purple: #c084fc;
+            --accent-gold: #ffd700;
+            --accent-lavender: #e9d5ff;
+        }
+
+        body {
+            font-family: 'Cairo', 'Amiri', sans-serif;
+            background: linear-gradient(135deg, #fff5f8 0%, #ffe4f1 50%, #ffd4e5 100%);
+            color: var(--text-primary);
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                radial-gradient(circle at 20% 80%, rgba(255, 182, 193, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(192, 132, 252, 0.2) 0%, transparent 50%),
+                radial-gradient(circle at 40% 40%, rgba(255, 215, 0, 0.1) 0%, transparent 40%);
+            z-index: -1;
+            animation: bgShift 20s ease-in-out infinite alternate;
+        }
+
+        @keyframes bgShift {
+            0% { transform: translateY(0) scale(1); }
+            100% { transform: translateY(-20px) scale(1.05); }
+        }
+
+        .butterflies-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+            overflow: hidden;
+        }
+
+        .butterfly {
+            position: absolute;
+            font-size: 30px;
+            animation: fly 15s infinite;
+            opacity: 0;
+        }
+
+        @keyframes fly {
+            0% {
+                opacity: 0;
+                transform: translate(0, 100vh) rotate(0deg) scale(0.5);
+            }
+            10% {
+                opacity: 1;
+            }
+            90% {
+                opacity: 1;
+            }
+            100% {
+                opacity: 0;
+                transform: translate(var(--tx), -100vh) rotate(720deg) scale(1);
+            }
+        }
+
+        .petals-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 2;
+            overflow: hidden;
+        }
+
+        .petal {
+            position: absolute;
+            font-size: 20px;
+            animation: fall linear infinite;
+            opacity: 0;
+        }
+
+        @keyframes fall {
+            0% {
+                opacity: 0;
+                transform: translateY(-20px) rotate(0deg);
+            }
+            10% {
+                opacity: 1;
+            }
+            90% {
+                opacity: 1;
+            }
+            100% {
+                opacity: 0;
+                transform: translateY(100vh) rotate(360deg);
+            }
+        }
+
+        .container {
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 50px 30px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+            z-index: 3;
+        }
+
+        .fade-in {
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        h1 {
+            font-family: 'Abril Fatface', 'Cairo', serif;
+            font-size: clamp(2.5rem, 9vw, 4.5rem);
+            font-weight: 400;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, var(--accent-pink), var(--accent-purple), var(--accent-gold));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: 2px;
+            text-shadow: 0 4px 15px rgba(255, 107, 157, 0.3);
+            animation: titleFloat 4s ease-in-out infinite;
+        }
+
+        @keyframes titleFloat {
+            0%, 100% {
+                transform: translateY(0);
+                filter: drop-shadow(0 4px 15px rgba(255, 107, 157, 0.3));
+            }
+            50% {
+                transform: translateY(-10px);
+                filter: drop-shadow(0 8px 25px rgba(255, 107, 157, 0.5));
+            }
+        }
+
+        .subtitle {
+            font-family: 'Amiri', serif;
+            font-size: clamp(1.2rem, 4vw, 1.6rem);
+            color: var(--accent-purple);
+            margin-bottom: 40px;
+            font-style: italic;
+            opacity: 0.9;
+        }
+
+        .flower-garden {
+            width: 100%;
+            max-width: 400px;
+            height: 350px;
+            margin: 40px auto;
+            position: relative;
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            gap: 30px;
+            animation: gardenGrow 2s ease-out;
+        }
+
+        @keyframes gardenGrow {
+            from {
+                transform: scale(0.8) translateY(50px);
+                opacity: 0;
+            }
+            to {
+                transform: scale(1) translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .flower {
+            position: relative;
+            animation: flowerSway 3s ease-in-out infinite;
+        }
+
+        .flower:nth-child(1) { animation-delay: 0s; }
+        .flower:nth-child(2) { animation-delay: 0.3s; }
+        .flower:nth-child(3) { animation-delay: 0.6s; }
+        .flower:nth-child(4) { animation-delay: 0.9s; }
+        .flower:nth-child(5) { animation-delay: 1.2s; }
+
+        @keyframes flowerSway {
+            0%, 100% {
+                transform: rotate(-3deg);
+            }
+            50% {
+                transform: rotate(3deg);
+            }
+        }
+
+        .stem {
+            width: 6px;
+            height: 120px;
+            background: linear-gradient(180deg, #90EE90 0%, #228B22 100%);
+            border-radius: 3px;
+            position: relative;
+        }
+
+        .bloom {
+            position: absolute;
+            top: -50px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 80px;
+            animation: bloomOpen 3s ease-out;
+        }
+
+        @keyframes bloomOpen {
+            0% {
+                transform: translateX(-50%) scale(0) rotate(0deg);
+                opacity: 0;
+            }
+            60% {
+                transform: translateX(-50%) scale(1.1) rotate(180deg);
+            }
+            100% {
+                transform: translateX(-50%) scale(1) rotate(360deg);
+                opacity: 1;
+            }
+        }
+
+        .petal-layer {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+        }
+
+        .flower-petal {
+            position: absolute;
+            width: 30px;
+            height: 45px;
+            border-radius: 50% 50% 50% 0;
+            transform-origin: bottom left;
+        }
+
+        .flower:nth-child(1) .flower-petal {
+            background: linear-gradient(135deg, #ff6b9d, #ff8fb3);
+        }
+
+        .flower:nth-child(2) .flower-petal {
+            background: linear-gradient(135deg, #ffd700, #ffed4e);
+        }
+
+        .flower:nth-child(3) .flower-petal {
+            background: linear-gradient(135deg, #c084fc, #d8b4fe);
+        }
+
+        .flower:nth-child(4) .flower-petal {
+            background: linear-gradient(135deg, #ff6b9d, #ff8fb3);
+        }
+
+        .flower:nth-child(5) .flower-petal {
+            background: linear-gradient(135deg, #ffd700, #ffed4e);
+        }
+
+        .flower-petal:nth-child(1) {
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) rotate(0deg);
+        }
+
+        .flower-petal:nth-child(2) {
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) rotate(72deg);
+        }
+
+        .flower-petal:nth-child(3) {
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) rotate(144deg);
+        }
+
+        .flower-petal:nth-child(4) {
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) rotate(216deg);
+        }
+
+        .flower-petal:nth-child(5) {
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) rotate(288deg);
+        }
+
+        .flower-center {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 20px;
+            height: 20px;
+            background: radial-gradient(circle, #ffd700, #ffaa00);
+            border-radius: 50%;
+            box-shadow: 0 0 10px rgba(255, 215, 0, 0.6);
+            animation: centerGlow 2s ease-in-out infinite;
+        }
+
+        @keyframes centerGlow {
+            0%, 100% {
+                box-shadow: 0 0 10px rgba(255, 215, 0, 0.6);
+            }
+            50% {
+                box-shadow: 0 0 20px rgba(255, 215, 0, 0.9);
+            }
+        }
+
+        .question {
+            font-family: 'Cairo', sans-serif;
+            font-size: clamp(1.6rem, 6vw, 2.3rem);
+            margin: 50px 0 60px;
+            font-weight: 600;
+            color: var(--text-primary);
+            text-shadow: 0 2px 10px rgba(255, 107, 157, 0.2);
+            line-height: 1.6;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 50px;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            margin-top: 30px;
+            min-height: 100px;
+            padding: 0 20px;
+        }
+
+        button {
+            font-family: 'Cairo', sans-serif;
+            padding: 22px 65px;
+            font-size: clamp(1.3rem, 4.5vw, 1.8rem);
+            border: 3px solid var(--accent-pink);
+            background: linear-gradient(135deg, #ffffff, #fff5f8);
+            color: var(--accent-pink);
+            cursor: pointer;
+            border-radius: 50px;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+            font-weight: 700;
+            letter-spacing: 1px;
+            box-shadow: 
+                0 8px 25px rgba(255, 107, 157, 0.3),
+                inset 0 1px 0 rgba(255, 255, 255, 0.8);
+        }
+
+        button::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(255, 107, 157, 0.3), transparent);
+            transform: translate(-50%, -50%);
+            transition: width 0.7s, height 0.7s;
+        }
+
+        button:hover::before {
+            width: 400px;
+            height: 400px;
+        }
+
+        button span {
+            position: relative;
+            z-index: 1;
+        }
+
+        #yesBtn {
+            background: linear-gradient(135deg, var(--accent-pink), var(--accent-rose));
+            color: white;
+            border-color: var(--accent-gold);
+            box-shadow: 
+                0 8px 30px rgba(255, 107, 157, 0.5),
+                0 0 40px rgba(255, 194, 212, 0.3),
+                inset 0 1px 0 rgba(255, 255, 255, 0.3);
+        }
+
+        #yesBtn:hover {
+            transform: scale(1.08) translateY(-3px);
+            box-shadow: 
+                0 12px 40px rgba(255, 107, 157, 0.6),
+                0 0 60px rgba(255, 194, 212, 0.5);
+        }
+
+        #noBtn {
+            transition: all 0.3s ease, transform 0.1s ease;
+        }
+
+        #noBtn:hover {
+            transform: scale(1.05);
+            border-color: var(--accent-purple);
+            box-shadow: 0 8px 30px rgba(192, 132, 252, 0.4);
+        }
+
+        .quotes-section {
+            display: none;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 70px 25px;
+            min-height: 100vh;
+        }
+
+        .quotes-section.active {
+            display: block;
+            animation: fadeIn 2.5s ease-in-out;
+        }
+
+        .section-title {
+            font-family: 'Abril Fatface', serif;
+            font-size: clamp(2.2rem, 7vw, 3.5rem);
+            text-align: center;
+            margin-bottom: 60px;
+            background: linear-gradient(135deg, var(--accent-pink), var(--accent-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: 2px;
+        }
+
+        .quote-card {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.95), rgba(255, 245, 248, 0.95));
+            border: 3px solid rgba(255, 107, 157, 0.3);
+            border-radius: 30px;
+            padding: 50px 40px;
+            margin-bottom: 50px;
+            opacity: 0;
+            transform: translateY(40px);
+            box-shadow: 
+                0 15px 50px rgba(255, 107, 157, 0.2),
+                0 0 40px rgba(192, 132, 252, 0.1),
+                inset 0 1px 0 rgba(255, 255, 255, 0.8);
+            position: relative;
+            overflow: hidden;
+            backdrop-filter: blur(10px);
+        }
+
+        .quote-card::before {
+            content: '🌸';
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            font-size: 80px;
+            opacity: 0.1;
+        }
+
+        .quote-card::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, transparent, rgba(255, 107, 157, 0.05));
+            opacity: 0;
+            transition: opacity 0.4s;
+        }
+
+        .quote-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent-pink);
+            box-shadow: 
+                0 20px 60px rgba(255, 107, 157, 0.3),
+                0 0 60px rgba(192, 132, 252, 0.2);
+        }
+
+        .quote-card:hover::after {
+            opacity: 1;
+        }
+
+        .quote-card.show {
+            animation: slideUp 1s ease-out forwards;
+        }
+
+        @keyframes slideUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .quote-text {
+            font-family: 'Cairo', sans-serif;
+            font-size: clamp(1.5rem, 4.5vw, 2.1rem);
+            line-height: 2.2;
+            color: var(--text-primary);
+            margin-bottom: 25px;
+            font-weight: 600;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .quote-emoji {
+            font-size: 1.3em;
+            margin: 0 10px;
+        }
+
+        .final-message {
+            text-align: center;
+            font-family: 'Cairo', sans-serif;
+            font-size: clamp(1.6rem, 5vw, 2.3rem);
+            margin: 80px 0;
+            padding: 60px 40px;
+            background: linear-gradient(135deg, 
+                rgba(255, 107, 157, 0.15), 
+                rgba(192, 132, 252, 0.15), 
+                rgba(255, 215, 0, 0.1));
+            border-radius: 30px;
+            border: 4px solid var(--accent-gold);
+            box-shadow: 
+                0 0 60px rgba(255, 215, 0, 0.3),
+                0 15px 50px rgba(255, 107, 157, 0.2),
+                inset 0 1px 0 rgba(255, 255, 255, 0.5);
+            animation: finalGlow 3s ease-in-out infinite;
+            backdrop-filter: blur(10px);
+            line-height: 2;
+            font-weight: 600;
+        }
+
+        @keyframes finalGlow {
+            0%, 100% {
+                box-shadow: 
+                    0 0 40px rgba(255, 215, 0, 0.3),
+                    0 15px 50px rgba(255, 107, 157, 0.2);
+                transform: scale(1);
+            }
+            50% {
+                box-shadow: 
+                    0 0 80px rgba(255, 215, 0, 0.5),
+                    0 20px 60px rgba(255, 107, 157, 0.3);
+                transform: scale(1.02);
+            }
+        }
+
+        .sparkle {
+            display: inline-block;
+            animation: sparkleRotate 2s ease-in-out infinite;
+            margin: 0 10px;
+            font-size: 1.3em;
+        }
+
+        @keyframes sparkleRotate {
+            0%, 100% {
+                transform: rotate(0deg) scale(1);
+            }
+            50% {
+                transform: rotate(180deg) scale(1.3);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 40px 20px;
+            }
+
+            .flower-garden {
+                height: 280px;
+                gap: 20px;
+            }
+
+            .stem {
+                height: 100px;
+            }
+
+            .bloom {
+                width: 60px;
+                height: 60px;
+            }
+
+            .buttons {
+                gap: 30px;
+            }
+
+            button {
+                padding: 18px 50px;
+            }
+
+            .quote-card {
+                padding: 40px 30px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 2.2rem;
+                margin-bottom: 15px;
+            }
+
+            .subtitle {
+                font-size: 1.1rem;
+            }
+
+            .flower-garden {
+                height: 240px;
+                gap: 15px;
+            }
+
+            .stem {
+                height: 80px;
+                width: 5px;
+            }
+
+            .bloom {
+                width: 50px;
+                height: 50px;
+            }
+
+            .question {
+                font-size: 1.4rem;
+                margin: 40px 0 50px;
+            }
+
+            .buttons {
+                gap: 20px;
+            }
+
+            button {
+                padding: 15px 40px;
+            }
+
+            .quote-card {
+                padding: 35px 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="butterflies-container" id="butterfliesContainer"></div>
+    <div class="petals-container" id="petalsContainer"></div>
+    
+    <div class="container fade-in" id="mainContainer">
+        <h1>مرحباً أميمة</h1>
+        <p class="subtitle">الفتاة الرائعة التي أنارت طريقي 🌟</p>
+        
+        <div class="flower-garden">
+            <div class="flower">
+                <div class="stem"></div>
+                <div class="bloom">
+                    <div class="petal-layer">
+                        <div class="flower-petal"></div>
+                        <div class="flower-petal"></div>
+                        <div class="flower-petal"></div>
+                        <div class="flower-petal"></div>
+                        <div class="flower-petal"></div>
+                    </div>
+                    <div class="flower-center"></div>
+                </div>
+            </div>
+            <div class="flower">
+                <div class="stem"></div>
+                <div class="bloom">
+                    <div class="petal-layer">
+                        <div class="flower-petal"></div>
+                        <div class="flower-petal"></div>
+                        <div class="flower-petal"></div>
+                        <div class="flower-petal"></div>
+                        <div class="flower-petal"></div>
+                    </div>
+                    <div class="flower-center"></div>
+                </div>
+            </div>
+            <div class="flower">
+                <div class="stem"></div>
+                <div class="bloom">
+                    <div class="petal-layer">
+                        <div class="flower-petal"></div>
+                        <div class="flower-petal"></div>
+                        <div class="flower-petal"></div>
+                        <div class="flower-petal"></div>
+                        <div class="flower-petal"></div>
+                    </div>
+                    <div class="flower-center"></div>
+                </div>
+            </div>
+            <div class="flower">
+                <div class="stem"></div>
+                <div class="bloom">
+                    <div class="petal-layer">
+                        <div class="flower-petal"></div>
+                        <div class="flower-petal"></div>
+                        <div class="flower-petal"></div>
+                        <div class="flower-petal"></div>
+                        <div class="flower-petal"></div>
+                    </div>
+                    <div class="flower-center"></div>
+                </div>
+            </div>
+            <div class="flower">
+                <div class="stem"></div>
+                <div class="bloom">
+                    <div class="petal-layer">
+                        <div class="flower-petal"></div>
+                        <div class="flower-petal"></div>
+                        <div class="flower-petal"></div>
+                        <div class="flower-petal"></div>
+                        <div class="flower-petal"></div>
+                    </div>
+                    <div class="flower-center"></div>
+                </div>
+            </div>
+        </div>
+        
+        <p class="question" id="questionText">هل ستبقين سعيدة من أجلي طوال العمر؟ 💝</p>
+        
+        <div class="buttons">
+            <button id="yesBtn"><span>نعم</span></button>
+            <button id="noBtn"><span>لا</span></button>
+        </div>
+    </div>
+
+    <div class="quotes-section" id="quotesSection">
+        <h2 class="section-title">لأميمة الملاك 🌸</h2>
+
+        <div class="quote-card">
+            <p class="quote-text">
+                <span class="quote-emoji">✨</span>
+                ابتسمي.. فأنتِ أجمل ما رأيت
+                <span class="quote-emoji">✨</span>
+            </p>
+        </div>
+
+        <div class="quote-card">
+            <p class="quote-text">
+                <span class="quote-emoji">🌟</span>
+                أنتِ أفضل إنسان قابلته في حياتي
+                <span class="quote-emoji">🌟</span>
+            </p>
+        </div>
+
+        <div class="quote-card">
+            <p class="quote-text">
+                <span class="quote-emoji">🦋</span>
+                هي نقية.. هي جميلة.. هي رائعة.. هي أنتِ
+                <span class="quote-emoji">🦋</span>
+            </p>
+        </div>
+
+        <div class="quote-card">
+            <p class="quote-text">
+                <span class="quote-emoji">💫</span>
+                بفضلكِ تعلمت أن النجاح يبدأ بإنسان يؤمن بك
+                <span class="quote-emoji">💫</span>
+            </p>
+        </div>
+
+        <div class="quote-card">
+            <p class="quote-text">
+                <span class="quote-emoji">🌺</span>
+                أنتِ لم تساعديني فقط.. أنتِ أعدتِ بناء ثقتي بنفسي
+                <span class="quote-emoji">🌺</span>
+            </p>
+        </div>
+
+        <div class="quote-card">
+            <p class="quote-text">
+                <span class="quote-emoji">🌸</span>
+                قلبكِ الطيب جعل الصعب سهلاً والمستحيل ممكناً
+                <span class="quote-emoji">🌸</span>
+            </p>
+        </div>
+
+        <div class="quote-card">
+            <p class="quote-text">
+                <span class="quote-emoji">💖</span>
+                أنتِ البطلة الحقيقية في قصة نجاحي
+                <span class="quote-emoji">💖</span>
+            </p>
+        </div>
+
+        <div class="quote-card">
+            <p class="quote-text">
+                <span class="quote-emoji">🎀</span>
+                ليس كل الملائكة في السماء.. بعضهم يمشي بيننا
+                <span class="quote-emoji">🎀</span>
+            </p>
+        </div>
+
+        <div class="quote-card">
+            <p class="quote-text">
+                <span class="quote-emoji">🌹</span>
+                طيبتكِ كانت النور في أحلك أيامي
+                <span class="quote-emoji">🌹</span>
+            </p>
+        </div>
+
+        <div class="quote-card">
+            <p class="quote-text">
+                <span class="quote-emoji">✨</span>
+                أنتِ الدليل الحي على أن الخير لا يزال موجوداً
+                <span class="quote-emoji">✨</span>
+            </p>
+        </div>
+
+        <div class="quote-card">
+            <p class="quote-text">
+                <span class="quote-emoji">💝</span>
+                بسببكِ أصبحت أؤمن بالمعجزات مرة أخرى
+                <span class="quote-emoji">💝</span>
+            </p>
+        </div>
+
+        <div class="quote-card">
+            <p class="quote-text">
+                <span class="quote-emoji">🦋</span>
+                جمالكِ ليس فقط في الشكل.. بل في القلب والروح
+                <span class="quote-emoji">🦋</span>
+            </p>
+        </div>
+
+        <div class="quote-card">
+            <p class="quote-text">
+                <span class="quote-emoji">🌟</span>
+                أنتِ السبب الذي يجعلني أؤمن بأن الحياة جميلة
+                <span class="quote-emoji">🌟</span>
+            </p>
+        </div>
+
+        <div class="quote-card">
+            <p class="quote-text">
+                <span class="quote-emoji">💐</span>
+                شكراً لأنكِ علمتيني أن أكون أفضل نسخة من نفسي
+                <span class="quote-emoji">💐</span>
+            </p>
+        </div>
+
+        <div class="quote-card">
+            <p class="quote-text">
+                <span class="quote-emoji">🎯</span>
+                كل نجاح أحققه هو بصمة من طيبتكِ وإيمانكِ بي
+                <span class="quote-emoji">🎯</span>
+            </p>
+        </div>
+
+        <div class="final-message">
+            <span class="sparkle">✨</span>
+            شكراً لأنكِ كنتِ معي في كل شيء
+            <span class="sparkle">✨</span>
+            <br><br>
+            أنتِ رائعة جداً يا أميمة
+            <br><br>
+            <span class="sparkle">🌟</span>
+            أتمنى أن تنجحي هذه السنة في الباكالوريا بتفوق
+            <span class="sparkle">🌟</span>
+            <br><br>
+            <span class="sparkle">💝</span>
+            ابقي سعيدة دائماً.. العالم يحتاج لابتسامتكِ
+            <span class="sparkle">💝</span>
+            <br><br>
+            <span style="font-size: 0.8em; color: var(--accent-pink); font-weight: 700;">
+                🦋 من ريان.. بكل الامتنان والتقدير 🦋
+            </span>
+        </div>
+    </div>
+
+    <!-- ⚠️ IMPORTANT: Place your song file (qalbi_ya_qalbi.mp3) in the same folder -->
+    <audio id="backgroundMusic" loop preload="auto">
+        <source src="qalbi_ya_qalbi.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        let stage = 1;
+        let growthFactor = 1;
+        let isRunningAway = false;
+        const yesBtn = document.getElementById('yesBtn');
+        const noBtn = document.getElementById('noBtn');
+        const questionText = document.getElementById('questionText');
+        const mainContainer = document.getElementById('mainContainer');
+        const quotesSection = document.getElementById('quotesSection');
+        const music = document.getElementById('backgroundMusic');
+        const butterfliesContainer = document.getElementById('butterfliesContainer');
+        const petalsContainer = document.getElementById('petalsContainer');
+
+        // Preload music
+        music.load();
+
+        // Create butterflies
+        function createButterfly() {
+            const butterfly = document.createElement('div');
+            butterfly.className = 'butterfly';
+            const butterflies = ['🦋', '🦋', '🦋'];
+            butterfly.textContent = butterflies[Math.floor(Math.random() * butterflies.length)];
+            butterfly.style.left = Math.random() * 100 + '%';
+            butterfly.style.setProperty('--tx', (Math.random() * 200 - 100) + 'px');
+            butterfly.style.animationDuration = (Math.random() * 10 + 10) + 's';
+            butterfly.style.animationDelay = Math.random() * 5 + 's';
+            butterfliesContainer.appendChild(butterfly);
+
+            setTimeout(() => {
+                butterfly.remove();
+            }, 20000);
+        }
+
+        // Create falling petals
+        function createPetal() {
+            const petal = document.createElement('div');
+            petal.className = 'petal';
+            const petals = ['🌸', '🌺', '🌼', '🌷', '🌹'];
+            petal.textContent = petals[Math.floor(Math.random() * petals.length)];
+            petal.style.left = Math.random() * 100 + '%';
+            petal.style.animationDuration = (Math.random() * 5 + 6) + 's';
+            petal.style.animationDelay = Math.random() * 3 + 's';
+            petal.style.fontSize = (Math.random() * 10 + 15) + 'px';
+            petalsContainer.appendChild(petal);
+
+            setTimeout(() => {
+                petal.remove();
+            }, 12000);
+        }
+
+        // Music control
+        function playMusic() {
+            // Start at 30 seconds
+            music.currentTime = 30;
+            
+            const playPromise = music.play();
+            
+            if (playPromise !== undefined) {
+                playPromise.then(() => {
+                    console.log('🎵 Music started at 30 seconds!');
+                }).catch(error => {
+                    console.log('⚠️ Autoplay blocked. Music will play on interaction...');
+                    
+                    const playOnInteraction = () => {
+                        music.currentTime = 30;
+                        music.play()
+                            .then(() => {
+                                console.log('🎵 Music started after interaction!');
+                                document.removeEventListener('click', playOnInteraction);
+                                document.removeEventListener('touchstart', playOnInteraction);
+                                document.removeEventListener('scroll', playOnInteraction);
+                            })
+                            .catch(e => console.log('Music error:', e));
+                    };
+                    
+                    document.addEventListener('click', playOnInteraction);
+                    document.addEventListener('touchstart', playOnInteraction);
+                    document.addEventListener('scroll', playOnInteraction);
+                });
+            }
+        }
+
+        // Yes button handler
+        yesBtn.addEventListener('click', function() {
+            if (stage === 1) {
+                stage = 2;
+                growthFactor = 1;
+                isRunningAway = false;
+                
+                questionText.textContent = 'هل أنتِ أجمل فتاة في العالم؟ 🌹';
+                
+                yesBtn.style.transform = 'scale(1)';
+                noBtn.style.position = 'relative';
+                noBtn.style.left = '0';
+                noBtn.style.top = '0';
+                
+                // Create celebration effects
+                for (let i = 0; i < 15; i++) {
+                    setTimeout(() => createButterfly(), i * 100);
+                    setTimeout(() => createPetal(), i * 150);
+                }
+                
+            } else if (stage === 2) {
+                // Transition to quotes
+                mainContainer.style.animation = 'fadeIn 1.5s ease-in-out reverse';
+                
+                setTimeout(() => {
+                    mainContainer.style.display = 'none';
+                    quotesSection.classList.add('active');
+                    
+                    // Show quotes
+                    const quoteCards = document.querySelectorAll('.quote-card');
+                    quoteCards.forEach((card, index) => {
+                        setTimeout(() => {
+                            card.classList.add('show');
+                        }, index * 700);
+                    });
+                    
+                    // Start music
+                    setTimeout(() => {
+                        playMusic();
+                    }, 2000);
+                    
+                    // Continue effects
+                    setInterval(createPetal, 800);
+                    setInterval(createButterfly, 3000);
+                    
+                }, 1500);
+            }
+        });
+
+        // No button handler
+        function handleNoButton(e) {
+            e.preventDefault();
+            if (growthFactor < 3) {
+                growthFactor += 0.35;
+                yesBtn.style.transform = `scale(${growthFactor})`;
+                yesBtn.style.transition = 'transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275)';
+            } else if (!isRunningAway) {
+                isRunningAway = true;
+                noBtn.style.position = 'fixed';
+                noBtn.style.zIndex = '1000';
+            }
+        }
+
+        noBtn.addEventListener('click', handleNoButton);
+        noBtn.addEventListener('mouseenter', handleNoButton);
+        noBtn.addEventListener('touchstart', handleNoButton, { passive: false });
+
+        // Make No button run away
+        document.addEventListener('mousemove', function(e) {
+            if (isRunningAway) {
+                moveNoButton(e.clientX, e.clientY);
+            }
+        });
+
+        document.addEventListener('touchmove', function(e) {
+            if (isRunningAway) {
+                const touch = e.touches[0];
+                moveNoButton(touch.clientX, touch.clientY);
+                e.preventDefault();
+            }
+        }, { passive: false });
+
+        function moveNoButton(mouseX, mouseY) {
+            const btnRect = noBtn.getBoundingClientRect();
+            const btnCenterX = btnRect.left + btnRect.width / 2;
+            const btnCenterY = btnRect.top + btnRect.height / 2;
+            
+            const deltaX = mouseX - btnCenterX;
+            const deltaY = mouseY - btnCenterY;
+            const distance = Math.sqrt(deltaX * deltaX + deltaY * deltaY);
+            
+            if (distance < 180) {
+                const angle = Math.atan2(deltaY, deltaX);
+                const moveDistance = 250;
+                
+                let newX = btnCenterX - Math.cos(angle) * moveDistance;
+                let newY = btnCenterY - Math.sin(angle) * moveDistance;
+                
+                const margin = 60;
+                const maxX = window.innerWidth - btnRect.width - margin;
+                const maxY = window.innerHeight - btnRect.height - margin;
+                
+                newX = Math.max(margin, Math.min(newX, maxX));
+                newY = Math.max(margin, Math.min(newY, maxY));
+                
+                noBtn.style.left = newX + 'px';
+                noBtn.style.top = newY + 'px';
+                noBtn.style.transition = 'all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275)';
+            }
+        }
+
+        // Initialize effects
+        setTimeout(() => {
+            for (let i = 0; i < 8; i++) {
+                setTimeout(() => createButterfly(), i * 500);
+                setTimeout(() => createPetal(), i * 400);
+            }
+        }, 1000);
+
+        // Continuous effects
+        setInterval(createButterfly, 4000);
+        setInterval(createPetal, 2500);
+    </script>
+</body>
+</html>
